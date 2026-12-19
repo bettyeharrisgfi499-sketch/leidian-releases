@@ -1,1 +1,1 @@
-{"version": "1.3.1", "versionCode": 6, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["优化：主页统计卡文字配色、关于页图标与桌面统一、启动页位置微调"], "forceUpdate": false}
+{"changelog":["新增：人物详情页雷点分布雷达图","新增：雷达图自动统计标签占比","优化：人物详情页信息层级调整"],"downloadUrl":"https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64","forceUpdate":false,"version":"1.4","versionCode":7}
