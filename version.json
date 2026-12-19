@@ -1,1 +1,1 @@
-{"version": "1.4.3", "versionCode": 11, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["修复：智能标签建议和敏感信息检测改为输入停顿后自动触发；移除无效的AI帮我写功能"], "forceUpdate": false}
+{"version": "1.5.0", "versionCode": 12, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["新增：记录文字可选12种颜色，支持加粗，不同人的雷点更容易区分"], "forceUpdate": false}
