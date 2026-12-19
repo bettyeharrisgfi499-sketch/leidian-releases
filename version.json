@@ -1,1 +1,1 @@
-{"changelog":["新增：人物详情页雷点分布雷达图","新增：雷达图自动统计标签占比","优化：人物详情页信息层级调整"],"downloadUrl":"https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64","forceUpdate":false,"version":"1.4","versionCode":7}
+{"version":"1.4.1","versionCode":8,"downloadUrl":"https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64","changelog":["修复：雷达图顶点标签截断过短的问题","新增：点击雷达图顶点可查看该标签下所有记录","优化：雷达图在少量标签时的视觉表现"],"forceUpdate":false}
