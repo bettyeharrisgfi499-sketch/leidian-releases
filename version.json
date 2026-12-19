@@ -1,1 +1,1 @@
-{"version": "1.5.0", "versionCode": 12, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["新增：记录文字可选12种颜色，支持加粗，不同人的雷点更容易区分"], "forceUpdate": false}
+{"version": "1.6.0", "versionCode": 13, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["新增：搜索支持日期和标签；头像可从相册选择，默认头像改为彩色首字；主题颜色扩充到16种", "修复：白色文字底色过深；月度回顾统计条数不准"], "forceUpdate": false}
