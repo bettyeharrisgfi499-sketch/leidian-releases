@@ -1,1 +1,1 @@
-{"version": "1.7.3", "versionCode": 17, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["修复：计算器界面改为浅色模式（白底），贴近系统原生", "重构：计算器锁定竖屏，科学模式改为按钮切换", "优化：天气伪装增加位置估算说明文字", "修复：启动页标题严格居中"], "forceUpdate": false}
+{"version": "1.7.4", "versionCode": 18, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["修复：科学函数自动补右括号", "优化：计算器显示区间距调整", "优化：C/AC 按钮逻辑区分"], "forceUpdate": false}
