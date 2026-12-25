@@ -1,1 +1,1 @@
-{"version": "1.8.5", "versionCode": 24, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["修复：导出到下载目录后「打开备份文件夹」误报还没有导出过备份"], "forceUpdate": false}
+{"version": "1.8.6", "versionCode": 25, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["新增：一键恢复上次备份（不用去文件管理器手动选）"], "forceUpdate": false}
