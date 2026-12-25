@@ -1,1 +1,1 @@
-{"version": "1.8.8", "versionCode": 27, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["修复：切换主题色后全局同步生效", "修复：问AI用户头像显示昵称首字", "优化：小雷头像跟随主题色"], "forceUpdate": false}
+{"version": "1.8.8", "versionCode": 27, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["修复：切换主题色后全局同步生效", "修复：问AI用户头像显示昵称首字", "修复：暗黑模式下卡片文字与状态栏适配", "优化：小雷头像跟随主题色"], "forceUpdate": false}
