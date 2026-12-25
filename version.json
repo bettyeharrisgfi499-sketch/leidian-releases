@@ -1,1 +1,1 @@
-{"version": "1.8.7", "versionCode": 26, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["新增：添加人物可选择认识时间（今天/自定义/不记得）"], "forceUpdate": false}
+{"version": "1.8.8", "versionCode": 27, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["修复：切换主题色后全局同步生效", "修复：问AI用户头像显示昵称首字", "优化：小雷头像跟随主题色"], "forceUpdate": false}
