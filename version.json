@@ -1,1 +1,1 @@
-{"version": "1.8.3", "versionCode": 22, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["修复：人物创建时间迁移被异常行阻断的问题", "修复：时间筛选结果界面显示不正确的问题", "修复：导出备份写入保存位置的回调问题", "优化：照片路径字段编码，防字段错位"], "forceUpdate": false}
+{"version": "1.8.4", "versionCode": 23, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["新增：导出到下载目录（不选位置，直接存 Download）", "新增：分享备份文件（发微信/QQ/云盘兜底）"], "forceUpdate": false}
