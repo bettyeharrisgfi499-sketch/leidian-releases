@@ -1,0 +1,1 @@
+{"cloudflare":{"bindings":{"ADMIN_PASSWORD":{"description":"管理网页的登录密码，自己设一个，不要告诉任何人。打开反馈收件箱网页时用户名填 admin，密码填这个。"}}},"devDependencies":{"wrangler":"^4.0.0"},"name":"leidian-feedback-worker","private":true,"scripts":{"deploy":"wrangler deploy"},"type":"module","version":"1.0.0"}
