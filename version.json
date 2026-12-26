@@ -1,1 +1,1 @@
-{"version": "1.9.1.1", "versionCode": 33, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["修复：反馈语音转文字不出字", "优化：转文字失败时显示原因", "优化：语音反馈更稳定"], "forceUpdate": false}
+{"version": "1.9.2", "versionCode": 34, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["修复：反馈语音转文字不出字", "优化：转文字失败时显示原因", "优化：语音反馈更稳定"], "forceUpdate": false}
