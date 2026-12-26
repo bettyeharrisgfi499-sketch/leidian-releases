@@ -1,1 +1,1 @@
-{"version": "1.9.3", "versionCode": 39, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["优化：反馈提交更方便", "优化：反馈发送失败自动生成文件", "修复：已知问题修复"], "forceUpdate": false}
+{"version": "1.9.3", "versionCode": 40, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["优化：意见反馈改为内嵌问卷，填写提交更方便", "优化：核心功能离线可用，仅意见反馈需联网", "新增：离线备用可生成反馈文件分享"], "forceUpdate": false}
