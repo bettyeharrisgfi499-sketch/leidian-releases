@@ -1,1 +1,1 @@
-{"version": "1.9.1", "versionCode": 37, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["优化：统一底部导航栏为胶囊高亮样式", "移除：意见反馈中的语音输入功能", "优化：精简反馈附件，仅保留截图与录屏"], "forceUpdate": false}
+{"version": "1.9.2", "versionCode": 38, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["优化：反馈发送更规范", "优化：设置页更简洁", "修复：已知问题修复"], "forceUpdate": false}
