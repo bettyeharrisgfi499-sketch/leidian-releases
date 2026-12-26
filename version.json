@@ -1,1 +1,1 @@
-{"version": "1.8.8.1", "versionCode": 28, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["修复：「问AI」标识跟随主题色", "优化：问AI头像与发送按钮配色", "优化：暗黑模式背景更纯净"], "forceUpdate": false}
+{"version": "1.8.8.2", "versionCode": 29, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["修复：启动页适配暗黑模式", "优化：暗黑启动不再闪眼", "优化：启动页与主页明暗衔接更自然"], "forceUpdate": false}
