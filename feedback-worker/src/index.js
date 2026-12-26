@@ -28,9 +28,24 @@ export default {
       return receiveFeedback(request, env);
     }
 
-    // 下面都是管理端，先验密码
-    const authError = checkAdmin(request, env);
-    if (authError) return authError;
+    // 登录页：用网页表单 + Cookie，不用浏览器自带的弹框验证
+    // （手机浏览器对弹框验证支持不好，会反复弹；中文密码也会解码失败）
+    if (url.pathname === "/login") {
+      if (request.method === "GET") return loginPage("");
+      if (request.method === "POST") return doLogin(request, env);
+    }
+    if (url.pathname === "/logout") {
+      return new Response(null, { status: 302, headers: {
+        "Location": "/login",
+        "Set-Cookie": "leidian_admin=; Path=/; Max-Age=0; HttpOnly; SameSite=Lax",
+      }});
+    }
+
+    // 下面都是管理端，先验密码（Cookie 或 Basic 都行）
+    if (!(await isAdmin(request, env))) {
+      if (url.pathname.startsWith("/api/")) return json({ ok: false, error: "unauthorized" }, 401);
+      return new Response(null, { status: 302, headers: { "Location": "/login" } });
+    }
 
     if (request.method === "GET" && url.pathname === "/") {
       return new Response(ADMIN_PAGE, {
@@ -131,25 +146,79 @@ async function listFeedback(env) {
   return json({ ok: true, count: items.length, items: items });
 }
 
-// ---------- 管理员密码（HTTP Basic Auth） ----------
-function checkAdmin(request, env) {
-  if (!env.ADMIN_PASSWORD) {
-    return text("还没设置 ADMIN_PASSWORD 密钥，管理页已锁定。去 Worker 设置里加一个 Secret：变量名 ADMIN_PASSWORD，值设你自己的密码。", 503);
-  }
+// ---------- 管理员密码（网页表单 Cookie 为主，Basic 兜底） ----------
+async function adminToken(env) {
+  const data = new TextEncoder().encode("leidian-feedback:" + env.ADMIN_PASSWORD);
+  const hash = await crypto.subtle.digest("SHA-256", data);
+  return Array.from(new Uint8Array(hash))
+    .map(function (b) { return b.toString(16).padStart(2, "0"); }).join("");
+}
+
+async function isAdmin(request, env) {
+  if (!env.ADMIN_PASSWORD) return false;
+  const cookie = request.headers.get("Cookie") || "";
+  const token = await adminToken(env);
+  if (cookie.split(";").some(function (c) {
+    return c.trim() === "leidian_admin=" + token;
+  })) return true;
   const header = request.headers.get("Authorization") || "";
   if (header.startsWith("Basic ")) {
     try {
-      const decoded = atob(header.slice(6));
+      const bin = atob(header.slice(6));
+      const bytes = Uint8Array.from(bin, function (c) { return c.charCodeAt(0); });
+      const decoded = new TextDecoder().decode(bytes);
       const idx = decoded.indexOf(":");
-      const user = decoded.slice(0, idx);
-      const pass = decoded.slice(idx + 1);
-      if (user === "admin" && pass === env.ADMIN_PASSWORD) return null;
-    } catch (e) { /* 落到下面要求登录 */ }
+      if (decoded.slice(0, idx) === "admin" &&
+          decoded.slice(idx + 1) === env.ADMIN_PASSWORD) return true;
+    } catch (e) { /* 不是合法 Basic 头 */ }
   }
-  return new Response("需要登录", {
-    status: 401,
-    headers: { "WWW-Authenticate": 'Basic realm="leidian-feedback"' },
-  });
+  return false;
+}
+
+function loginPage(error) {
+  const html = `<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雷点反馈收件箱 · 登录</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; background: #fff7ec;
+         display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  .box { background: #fff; border-radius: 16px; padding: 28px 24px; width: 86%;
+         max-width: 340px; box-shadow: 0 2px 12px rgba(0,0,0,.1); }
+  h1 { font-size: 20px; margin: 0 0 6px; }
+  p { color: #777; font-size: 14px; margin: 0 0 18px; }
+  input { width: 100%; box-sizing: border-box; padding: 12px; font-size: 16px;
+          border: 1px solid #ddd; border-radius: 8px; margin-bottom: 12px; }
+  button { width: 100%; padding: 12px; font-size: 16px; border: 0; border-radius: 8px;
+           background: #ff8c1a; color: #fff; }
+  .err { color: #c00; font-size: 14px; margin-bottom: 12px; }
+</style></head><body>
+<form class="box" method="POST" action="/login">
+  <h1>雷点反馈收件箱</h1>
+  <p>输入部署时设置的管理员密码</p>
+  ${error ? '<div class="err">' + error + "</div>" : ""}
+  <input type="password" name="password" placeholder="管理员密码" autofocus>
+  <button type="submit">登录</button>
+</form>
+</body></html>`;
+  return new Response(html, { headers: {
+    "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store",
+  }});
+}
+
+async function doLogin(request, env) {
+  if (!env.ADMIN_PASSWORD) {
+    return loginPage("还没设置 ADMIN_PASSWORD 密钥，去 Worker 设置里加上再登录。");
+  }
+  const form = await request.formData().catch(function () { return null; });
+  const pass = form ? String(form.get("password") || "") : "";
+  if (pass !== env.ADMIN_PASSWORD) return loginPage("密码不对，再试一次。");
+  const token = await adminToken(env);
+  return new Response(null, { status: 302, headers: {
+    "Location": "/",
+    "Set-Cookie": "leidian_admin=" + token +
+      "; Path=/; Max-Age=2592000; HttpOnly; SameSite=Lax; Secure",
+  }});
 }
 
 // ---------- 小工具 ----------
