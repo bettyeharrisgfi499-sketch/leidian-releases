@@ -1,0 +1,1 @@
+{"version": "1.0.3", "versionCode": 5, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian-dev.apk.b64", "changelog": ["新增：开发者版自动更新，有新版自动弹窗提醒", "修复：离线备用按钮无网络时点不动，现始终可点击", "优化：离线反馈分享自动带上开发者邮箱"], "forceUpdate": false}
