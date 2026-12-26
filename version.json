@@ -1,1 +1,1 @@
-{"version": "1.8.8.3", "versionCode": 30, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["修复：快速点击底部导航不再闪烁叠加", "优化：重复点击当前页签保持不动", "优化：页签切换更跟手稳定"], "forceUpdate": false}
+{"version": "1.9.0", "versionCode": 31, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["新增：原生意见反馈页面", "新增：反馈可附截图、录屏和语音", "优化：反馈无需跳转邮箱"], "forceUpdate": false}
