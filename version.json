@@ -1,1 +1,1 @@
-{"version": "1.9.3", "versionCode": 40, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["优化：意见反馈改为内嵌问卷，填写提交更方便", "优化：核心功能离线可用，仅意见反馈需联网", "新增：离线备用可生成反馈文件分享"], "forceUpdate": false}
+{"version": "1.9.4", "versionCode": 41, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["修复：离线备用按钮无网络时点不动，现始终可点击", "优化：离线反馈分享自动带上开发者邮箱", "修复：已知问题修复"], "forceUpdate": false}
