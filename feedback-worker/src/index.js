@@ -16,6 +16,11 @@ export default {
       return text("ok");
     }
 
+    // 网站图标直接放行：否则浏览器请求图标时拿到 401，会反复弹登录框
+    if (url.pathname === "/favicon.ico") {
+      return new Response(null, { status: 204 });
+    }
+
     // 接收反馈：App 的 WEBHOOK_URL 填 https://你的地址/feedback
     // （填根地址 https://你的地址 也行，POST 到 / 同样接收）
     if (request.method === "POST" &&
@@ -231,7 +236,7 @@ function render() {
     del.textContent = "删除";
     del.onclick = function () {
       if (!confirm("删除这条反馈？")) return;
-      fetch("/api/item?key=" + encodeURIComponent(r.key), { method: "DELETE" })
+      fetch("/api/item?key=" + encodeURIComponent(r.key), { method: "DELETE", credentials: "same-origin" })
         .then(load);
     };
     var type = document.createElement("span"); type.className = "type";
@@ -260,7 +265,7 @@ function render() {
 }
 function load() {
   document.getElementById("count").textContent = "加载中…";
-  fetch("/api/list").then(function (r) { return r.json(); }).then(function (d) {
+  fetch("/api/list", { credentials: "same-origin" }).then(function (r) { return r.json(); }).then(function (d) {
     all = d.items || [];
     render();
   }).catch(function () {
