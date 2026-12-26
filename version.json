@@ -1,1 +1,1 @@
-{"version": "1.9.2", "versionCode": 38, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["优化：反馈发送更规范", "优化：设置页更简洁", "修复：已知问题修复"], "forceUpdate": false}
+{"version": "1.9.3", "versionCode": 39, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["优化：反馈提交更方便", "优化：反馈发送失败自动生成文件", "修复：已知问题修复"], "forceUpdate": false}
