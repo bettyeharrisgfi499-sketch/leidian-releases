@@ -1,1 +1,1 @@
-{"version": "1.8.8.2", "versionCode": 29, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["修复：启动页适配暗黑模式", "优化：暗黑启动不再闪眼", "优化：启动页与主页明暗衔接更自然"], "forceUpdate": false}
+{"version": "1.8.8.3", "versionCode": 30, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["修复：快速点击底部导航不再闪烁叠加", "优化：重复点击当前页签保持不动", "优化：页签切换更跟手稳定"], "forceUpdate": false}
