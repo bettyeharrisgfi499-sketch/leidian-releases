@@ -1,1 +1,1 @@
-{"version": "1.9.0", "versionCode": 31, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["新增：原生意见反馈页面", "新增：反馈可附截图、录屏和语音", "优化：反馈无需跳转邮箱"], "forceUpdate": false}
+{"version": "1.9.1", "versionCode": 32, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["新增：反馈语音实时转文字", "优化：识别文字自动填入反馈内容", "优化：语音反馈更方便"], "forceUpdate": false}
