@@ -1,1 +1,1 @@
-{"version": "1.9.4", "versionCode": 41, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["修复：离线备用按钮无网络时点不动，现始终可点击", "优化：离线反馈分享自动带上开发者邮箱", "修复：已知问题修复"], "forceUpdate": false}
+{"version": "1.9.4.1", "versionCode": 42, "downloadUrl": "https://raw.githubusercontent.com/bettyeharrisgfi499-sketch/leidian-releases/main/leidian.apk.b64", "changelog": ["优化：星级和筛选按钮更好点，触控区域加大", "优化：小字颜色加深，看得更清楚", "优化：设置页分组更清楚，间距字号更整齐"], "forceUpdate": false}
